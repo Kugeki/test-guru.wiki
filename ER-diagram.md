@@ -1,1 +1,1 @@
-![er_diagram3 drawio](https://github.com/Kugeki/test-guru/assets/54151036/724f5b1f-1107-4639-adc5-7d3942afa9fc)
+![er_diagram4 drawio](https://github.com/Kugeki/test-guru/assets/54151036/b94f5bd7-448a-497b-b093-d8630967f804)
